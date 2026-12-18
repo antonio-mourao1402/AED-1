@@ -68,7 +68,7 @@ On Linux or macOS, use `-o ed01` or `-o ed11` and run the executable with `./ed0
 
 ## Development notes
 
-These are academic exercises, preserved as a record of learning rather than production-ready software. ED04, ED06 and ED07 have known compilation issues in their original source versions. All other guides compiled successfully using GCC/G++ in a Linux environment; individual exercise behavior and cross-platform compatibility have not been fully tested.
+These are academic exercises, preserved as a record of learning rather than production-ready software. All 16 study guides compile successfully using GCC/G++ in a Linux environment. Individual exercise behavior and cross-platform compatibility have not been fully tested.
 
 ## Author
 

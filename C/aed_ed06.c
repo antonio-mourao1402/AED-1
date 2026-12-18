@@ -398,8 +398,8 @@ int main() {
         case 8: method_08();break;
         case 9: method_09();break;
         case 10: method_10();break;
-        case 11: method_11();break;
-        case 12: method_12();break;
+        case 11: method_E1();break;
+        case 12: method_E2();break;
         default: printf("Opcao invalida!\n");
     }
 

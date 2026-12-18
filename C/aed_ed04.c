@@ -78,18 +78,6 @@ void method_02 (void){
 #include <stdbool.h>
 #include <string.h>
 
-bool verificar(char letra)
-{
-    bool resultado = false;
-
-    if ('l' <= letra && letra <= 'q')
-    {
-        resultado = true;
-    }
-
-    return resultado;
-}
-
 bool verificarAmbas(char letra)
 {
     return (('l' <= letra && letra <= 'q') ||
