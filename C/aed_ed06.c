@@ -1,4 +1,4 @@
-//Estudo Dirigido 06 - Antonio Alves Mourao Neto - AED 1 - 912380
+//Estudo Dirigido 06 - Antonio Alves Mourao Neto - AED 1
 
 #include <stdio.h>
 #include <stdlib.h>

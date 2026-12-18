@@ -1,4 +1,4 @@
-//aed_ed05 - Antonio Alves Mourao Neto - 912380
+//aed_ed05 - Antonio Alves Mourao Neto
 #include <stdio.h>
 #include <math.h>
 

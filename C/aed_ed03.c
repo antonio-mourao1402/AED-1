@@ -1,4 +1,4 @@
-// Estudo dirigido 3 - Antonio Alves Mourao Neto_912380
+// Estudo dirigido 3 - Antonio Alves Mourao Neto
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

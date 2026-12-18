@@ -1,4 +1,6 @@
+# Build artifacts
 *.exe
 *.o
 *.obj
+*.out
 .vscode/
